@@ -69,7 +69,6 @@ func main() {
 
 		if err := json.NewDecoder(r.Body).Decode(&input); err != nil {
 			writeError(w, http.StatusBadRequest, "invalid json")
-			_]\,OP?blvgtc
 		}
 
 		resp, err := authService.Login(r.Context(), input)
